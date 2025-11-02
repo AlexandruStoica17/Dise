@@ -1,0 +1,42 @@
+[
+  {
+    "UserName": "ingredientprovider1",
+    "KnownAs": "Provider One",
+    "UserType": "IngredientProvider",
+    "Gender": "Male",
+    "City": "Bucharest",
+    "Country": "Romania"
+  },
+  {
+    "UserName": "ingredientprovider2",
+    "KnownAs": "Provider Two",
+    "UserType": "IngredientProvider",
+    "Gender": "Female",
+    "City": "Cluj",
+    "Country": "Romania"
+  },
+  {
+    "UserName": "cosmeticproducer1",
+    "KnownAs": "Producer One",
+    "UserType": "CosmeticProducer",
+    "Gender": "Male",
+    "City": "Timisoara",
+    "Country": "Romania"
+  },
+  {
+    "UserName": "customer1",
+    "KnownAs": "Customer One",
+    "UserType": "Customer",
+    "Gender": "Female",
+    "City": "Iasi",
+    "Country": "Romania"
+  },
+  {
+    "UserName": "customer2",
+    "KnownAs": "Customer Two",
+    "UserType": "Customer",
+    "Gender": "Male",
+    "City": "Constanta",
+    "Country": "Romania"
+  }
+]

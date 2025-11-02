@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "Cremă hidratantă cu aloe vera",
+    "Description": "Hidratare intensă, potrivită pentru toate tipurile de piele.",
+    "Price": 45.00,
+    "StockQuantity": 150,
+    "CosmeticProducerId": 2
+  },
+  {
+    "Name": "Balsam de buze cu unt de cacao",
+    "Description": "Protejează și hidratează buzele în sezonul rece.",
+    "Price": 15.00,
+    "StockQuantity": 300,
+    "CosmeticProducerId": 2
+  }
+]

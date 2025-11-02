@@ -1,0 +1,34 @@
+[
+  {
+    "Name": "Sugar",
+    "Description": "Sweet crystalline substance",
+    "Price": 10.50,
+    "Unit": "kg",
+    "QuantityAvailable": 100,
+    "IngredientProviderId": 1
+  },
+  {
+    "Name": "Olive Oil",
+    "Description": "Extra virgin olive oil",
+    "Price": 25.00,
+    "Unit": "l",
+    "QuantityAvailable": 50,
+    "IngredientProviderId": 2
+  },
+  {
+    "Name": "Cocoa Butter",
+    "Description": "Used for skin hydration and chocolate production",
+    "Price": 40.00,
+    "Unit": "kg",
+    "QuantityAvailable": 30,
+    "IngredientProviderId": 1
+  },
+  {
+    "Name": "Aloe Vera Gel",
+    "Description": "Natural soothing agent for skin",
+    "Price": 15.00,
+    "Unit": "l",
+    "QuantityAvailable": 60,
+    "IngredientProviderId": 2
+  }
+]
